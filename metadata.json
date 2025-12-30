@@ -1,0 +1,7 @@
+{
+  "name": "MAD Architectural Visualization",
+  "description": "A high-end architectural visualization studio application showcasing premium 3D renders, animations, and VR experiences.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
